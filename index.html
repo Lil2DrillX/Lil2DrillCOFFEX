@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Lil2DrillcoffeX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">Lil2DrillcoffeX</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link is-active">Главная</a>
+        <a href="places.html" class="nav__link">Кофейни</a>
+        <a href="story.html" class="nav__link">История</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero-anim">
+          <div class="eyebrow">Городской гид / выпуск 01</div>
+          <h1 class="font-serif hero__title">Хороший кофе.<br>Своё место.</h1>
+          <p class="hero__desc">
+            Открываем независимые кофейни, в которые хочется возвращаться.
+          </p>
+          <a href="places.html" class="btn btn--accent">Найти своё место ↗</a>
+
+          <div class="stats">
+            <span>24 места</span>
+            <span>03 района</span>
+            <span>01 город</span>
+          </div>
+        </div>
+
+        <div class="hero__media hero-anim hero-anim--delay">
+          <img
+            src="img/hero-1.webp"
+            alt="Интерьер независимой кофейни с деревянной стойкой и большими окнами"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Места -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow">Наш выбор</div>
+        <h2 class="font-serif section__title">Места</h2>
+        <p class="section__subtitle">Три адреса, с которых стоит начать знакомство с городом.</p>
+
+        <div class="places-grid">
+          <article class="place-card reveal">
+            <div class="place-card__thumb">
+              <img src="img/cafe-5-1.webp" alt="Кофейня №5">
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">Центр · 08:00–21:00</div>
+              <h3 class="font-serif place-card__name">Кофейня №5</h3>
+              <p class="place-card__text">Свет, выпечка и кофе без спешки.</p>
+              <a href="story.html?cafe=cafe-5" class="place-card__link">Смотреть место ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal">
+            <div class="place-card__thumb">
+              <img src="img/discovery-1.webp" alt="discovery coffee">
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">Север · 08:30–22:00</div>
+              <h3 class="font-serif place-card__name">discovery coffee</h3>
+              <p class="place-card__text">Место для разговоров и новых идей.</p>
+              <a href="story.html?cafe=discovery" class="place-card__link">Смотреть место ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal">
+            <div class="place-card__thumb">
+              <img src="img/krendel-1.webp" alt="Krendel">
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">Юг · 09:00–20:00</div>
+              <h3 class="font-serif place-card__name">Krendel</h3>
+              <p class="place-card__text">Фильтр-кофе и люди по соседству.</p>
+              <a href="story.html?cafe=krendel" class="place-card__link">Смотреть место ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Интерактивный выбор под настроение -->
+        <div class="picker-box reveal">
+          <div class="eyebrow" style="margin-bottom: 4px;">Подбор под момент</div>
+          <div class="picker-pills">
+            <button type="button" class="pill-btn is-selected" data-mood="calm">Тихо и без спешки</button>
+            <button type="button" class="pill-btn" data-mood="talk">Для разговора</button>
+            <button type="button" class="pill-btn" data-mood="filter">За фильтр-кофе</button>
+          </div>
+          <p class="picker-output" id="moodOutput">
+            Кофейня №5 — светлый зал, выпечка и спокойный кофе без спешки.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- История -->
+    <section class="section--alt story-band reveal">
+      <div class="container">
+        <div class="eyebrow">Не только кофе</div>
+        <h2 class="font-serif story-band__title">У каждого места есть история.</h2>
+        <p class="story-band__desc">
+          Знакомимся с людьми за стойкой и собираем живую карту городской кофейной культуры.
+        </p>
+        <a href="about.html" class="btn btn--dark">Исследовать карту ↗</a>
+      </div>
+    </section>
+
+    <!-- О проекте -->
+    <section class="story-band reveal">
+      <div class="container">
+        <div class="eyebrow eyebrow--muted">Кофе как повод</div>
+        <h2 class="font-serif story-band__title">Замедлиться — уже план.</h2>
+        <p class="story-band__desc">
+          Наш гид для тех, кто любит находить знакомое в новых местах и новое — по соседству.
+        </p>
+        <a href="about.html" class="btn btn--ghost-dark">О проекте ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Lil2DrillcoffeX</div>
+          <div class="footer__sub">Кулябин Артём Cs-306(c)</div>
+        </div>
+        <div class="footer__nav">
+          <a href="index.html">Главная</a>
+          <a href="places.html">Кофейни</a>
+          <a href="story.html">История кофейни</a>
+          <a href="about.html">О проекте</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        ©Lil2DrillciffeX 2026 • Экзамен по Веб Дизайну
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

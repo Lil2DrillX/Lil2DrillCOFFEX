@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О проекте — Lil2DrillcoffeX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">Lil2DrillcoffeX</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="places.html" class="nav__link">Кофейни</a>
+        <a href="story.html" class="nav__link">История</a>
+        <a href="about.html" class="nav__link is-active">О проекте</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero hero-anim">
+      <div class="container">
+        <div class="eyebrow">О ПРОЕКТЕ / НАША ИДЕЯ</div>
+        <h1 class="font-serif about-hero__title">Город состоит из мест и людей.</h1>
+        <p class="about-hero__desc">
+          Lil2DrillcoffeX — независимый гид, который помогает находить кофейни с характером и узнавать город ближе.
+        </p>
+      </div>
+    </section>
+
+    <section class="mission-band reveal">
+      <div class="container">
+        <div class="eyebrow">НАША МИССИЯ</div>
+        <h2 class="font-serif mission-band__title">Поддерживать локальное.</h2>
+        <p class="mission-band__desc">
+          Мы рассказываем не только о чашке кофе, но и о людях, идеях и маленьких ритуалах, которые делают город живым.
+        </p>
+      </div>
+    </section>
+
+    <section class="map-story-band reveal">
+      <div class="container">
+        <div class="eyebrow">АВТОРСКАЯ ФИШКА / ИНТЕРАКТИВ</div>
+        <h2 class="font-serif map-story__title">Карта кофейных историй</h2>
+        <p class="map-story__sub">Нажмите на точку на схеме города, чтобы открыть историю кофейни и маршрут.</p>
+
+        <div class="story-map-panel">
+          <div class="map-filters">
+            <button type="button" class="filter-btn is-active" data-map-zone="all">Все районы</button>
+            <button type="button" class="filter-btn" data-map-zone="center">Центр</button>
+            <button type="button" class="filter-btn" data-map-zone="north">Север</button>
+            <button type="button" class="filter-btn" data-map-zone="south">Юг</button>
+          </div>
+
+          <div class="map-layout">
+            <!-- Левая часть: визуальная схема города и маршрута -->
+            <div class="map-visual">
+              <svg class="map-svg" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+                <!-- Силуэт реки/набережной -->
+                <path d="M0,75 C130,55 170,150 290,145 C410,140 470,70 600,90 L600,128 C470,108 410,178 290,183 C170,188 130,93 0,113 Z" fill="#d7dfd0"/>
+                <!-- Условная сетка улиц -->
+                <line x1="120" y1="0" x2="175" y2="360" stroke="#dcd4c4" stroke-width="2"/>
+                <line x1="340" y1="0" x2="310" y2="360" stroke="#dcd4c4" stroke-width="2"/>
+                <line x1="0" y1="235" x2="600" y2="215" stroke="#dcd4c4" stroke-width="2"/>
+                <!-- Пунктирный маршрут между кофейнями -->
+                <path d="M168,122 Q265,140 330,192 T445,268" fill="none" stroke="#d45b38" stroke-width="2.5" stroke-dasharray="6 6"/>
+              </svg>
+
+              <button type="button" class="map-pin is-active" style="top: 34%; left: 28%;" data-zone="center" data-story="center">
+                <span class="map-pin__dot"></span>
+                <span>Центр · Кофейня №5</span>
+              </button>
+
+              <button type="button" class="map-pin" style="top: 53%; left: 55%;" data-zone="north" data-story="north">
+                <span class="map-pin__dot"></span>
+                <span>Север · discovery coffee</span>
+              </button>
+
+              <button type="button" class="map-pin" style="top: 74%; left: 74%;" data-zone="south" data-story="south">
+                <span class="map-pin__dot"></span>
+                <span>Юг · Krendel</span>
+              </button>
+
+              <div class="map-legend">Маршрут · 03 района · 03 истории</div>
+            </div>
+
+            <!-- Правая часть: карточка выбранной точки -->
+            <article class="map-preview-card" id="mapPreviewCard">
+              <div class="map-preview-card__img">
+                <img
+                  id="mapPreviewImg"
+                  src="img/cafe-5-1.webp"
+                  alt="Кофейня №5"
+                >
+              </div>
+              <div class="map-preview-card__body">
+                <div class="map-preview-card__meta" id="mapPreviewMeta">ЦЕНТР · 08:00–21:00 · УЛ. ТОРАЙГЫРОВА 36</div>
+                <h3 class="font-serif map-preview-card__title" id="mapPreviewTitle">Кофейня №5 · Тихое утро</h3>
+                <p class="map-preview-card__desc" id="mapPreviewDesc">
+                  Большие окна, тёплое дерево и утренний фильтр без спешки. Место, с которого начинается маршрут по центру.
+                </p>
+                <a href="story.html" class="place-card__link" id="mapPreviewLink">ЧИТАТЬ ИСТОРИЮ МЕСТА ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <a href="places.html" class="btn btn--dark">СМОТРЕТЬ ВСЕ МЕСТА ↗</a>
+      </div>
+    </section>
+
+    <section class="story-band reveal">
+      <div class="container">
+        <h2 class="font-serif story-band__title">Знаете место с историей?</h2>
+        <p class="story-band__desc">
+          Напишите нам: мы всегда рады новым знакомствам и рекомендациям.
+        </p>
+        <a href="contacts.html" class="btn btn--ghost-dark">НАПИСАТЬ НАМ ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Lil2DrillcoffeX</div>
+          <div class="footer__sub">Кулябин Артём Cs-306(c)</div>
+        </div>
+        <div class="footer__nav">
+          <a href="index.html">Главная</a>
+          <a href="places.html">Кофейни</a>
+          <a href="story.html">История кофейни</a>
+          <a href="about.html">О проекте</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        ©Lil2DrillciffeX 2026 • Экзамен по Веб Дизайну
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+

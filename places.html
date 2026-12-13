@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Lil2DrillcoffeX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">Lil2DrillcoffeX</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="places.html" class="nav__link is-active">Кофейни</a>
+        <a href="story.html?cafe=cafe-5" class="nav__link">История</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog-head">
+      <div class="container">
+        <div class="eyebrow">Городской гид / 06 мест</div>
+        <h1 class="font-serif catalog-title">Найдите своё место</h1>
+        <p class="catalog-sub">Независимые кофейни, проверенные нами и любимые соседями.</p>
+
+        <div class="filter-bar">
+          <button type="button" class="filter-btn is-active" data-zone="all">Все места</button>
+          <button type="button" class="filter-btn" data-zone="center">Центр</button>
+          <button type="button" class="filter-btn" data-zone="north">Север</button>
+          <button type="button" class="filter-btn" data-zone="south">Юг</button>
+        </div>
+
+        <div class="catalog-meta-row">
+          <span id="placesCount">НАЙДЕНО 06 МЕСТ</span>
+          <button type="button" class="sort-toggle" id="sortRecommended">СНАЧАЛА РЕКОМЕНДУЕМЫЕ ↗</button>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="place-card reveal" data-zone="center" data-rank="1">
+            <div class="place-card__thumb">
+              <img
+                src="img/cafe-5-1.webp"
+                alt="Кофейня №5"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">ЦЕНТР · 08:00–21:00</div>
+              <h2 class="font-serif place-card__name">Кофейня №5</h2>
+              <p class="place-card__text">Свет, выпечка и кофе без спешки.</p>
+              <a href="story.html?cafe=cafe-5" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-zone="north" data-rank="2">
+            <div class="place-card__thumb">
+              <img
+                src="img/discovery-1.webp"
+                alt="discovery coffee"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">СЕВЕР · 09:00–22:00</div>
+              <h2 class="font-serif place-card__name">discovery coffee</h2>
+              <p class="place-card__text">Место для разговоров и новых идей.</p>
+              <a href="story.html?cafe=discovery" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-zone="south" data-rank="3">
+            <div class="place-card__thumb">
+              <img
+                src="img/krendel-1.webp"
+                alt="Krendel"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">ЮГ · 08:30–20:00</div>
+              <h2 class="font-serif place-card__name">Krendel</h2>
+              <p class="place-card__text">Фильтр-кофе и люди по соседству.</p>
+              <a href="story.html?cafe=krendel" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-zone="center" data-rank="4">
+            <div class="place-card__thumb">
+              <img
+                src="img/boom-1.webp"
+                alt="Coffee Boom"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">ЦЕНТР · 08:00–21:00</div>
+              <h2 class="font-serif place-card__name">Coffee Boom</h2>
+              <p class="place-card__text">Свет, выпечка и кофе без спешки.</p>
+              <a href="story.html?cafe=coffee-boom" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-zone="north" data-rank="5">
+            <div class="place-card__thumb">
+              <img
+                src="img/biskvit-1.webp"
+                alt="Бисквит"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">СЕВЕР · 09:00–22:00</div>
+              <h2 class="font-serif place-card__name">Бисквит</h2>
+              <p class="place-card__text">Место для разговоров и новых идей.</p>
+              <a href="story.html?cafe=biskvit" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-zone="south" data-rank="6">
+            <div class="place-card__thumb">
+              <img
+                src="img/hizhina-1.webp"
+                alt="Хижина"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">ЮГ · 08:30–20:00</div>
+              <h2 class="font-serif place-card__name">Хижина</h2>
+              <p class="place-card__text">Фильтр-кофе и люди по соседству.</p>
+              <a href="story.html?cafe=hizhina" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="suggest-band reveal">
+      <div class="container">
+        <h2 class="font-serif suggest-band__title">Знаете хорошее место?</h2>
+        <p class="suggest-band__desc">Расскажите нам о кофейне, которую стоит добавить в гид.</p>
+        <a href="contacts.html" class="btn btn--dark">Предложить место ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Lil2DrillcoffeX</div>
+          <div class="footer__sub">Кулябин Артём Cs-306(c)</div>
+        </div>
+        <div class="footer__nav">
+          <a href="index.html">Главная</a>
+          <a href="places.html">Кофейни</a>
+          <a href="story.html">История кофейни</a>
+          <a href="about.html">О проекте</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        ©Lil2DrillciffeX 2026 • Экзамен по Веб Дизайну
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+

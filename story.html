@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня №5 — История — Lil2DrillcoffeX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">Lil2DrillcoffeX</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="places.html" class="nav__link">Кофейни</a>
+        <a href="story.html" class="nav__link is-active">История</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="story-hero">
+      <div class="container">
+        <div class="story-hero__meta">ЦЕНТР · 08:00–21:00</div>
+        <h1 class="font-serif story-hero__title">Кофейня №5</h1>
+        <p class="story-hero__sub">Место, где день начинается чуть медленнее.</p>
+        <div class="story-hero__tags">АДРЕС · ЧАСЫ · АТМОСФЕРА</div>
+
+        <div class="story-hero__cover">
+          <img
+            src="img/cafe-5-1.webp"
+            alt="Интерьер Кофейни №5"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="story-info-band reveal">
+      <div class="container story-info-grid">
+        <div>
+          <div class="eyebrow">История места</div>
+          <h2 class="font-serif story-info__title">Пауза посреди города</h2>
+          <p class="story-info__text">
+            За большими окнами — тёплое дерево, свежая выпечка и разговоры вполголоса.
+          </p>
+        </div>
+
+        <aside class="address-card">
+          <div class="address-card__label">АДРЕС</div>
+          <div class="address-card__value">ул. Султанмахмут Торайгырова 56</div>
+
+          <div class="address-card__label">ЧАСЫ РАБОТЫ</div>
+          <div class="address-card__value">Ежедневно · 08:00–21:00</div>
+
+          <button type="button" class="btn btn--dark" id="showMapBtn">ПОКАЗАТЬ НА КАРТЕ ↗</button>
+          <div class="map-note" id="mapNoteBox">
+            Координаты: ул. Султанмахмут Торайгырова 56 · ближайшая остановка в 2 минутах пешком.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="gallery-band reveal">
+      <div class="container">
+        <div class="eyebrow">АТМОСФЕРА</div>
+        <h2 class="font-serif gallery-band__title">Заглянуть внутрь</h2>
+
+        <div class="gallery-frame">
+          <img
+            id="storySlideImg"
+            src="img/discovery-1.webp"
+            alt="Приготовление фильтр-кофе в Кофейне №5"
+          >
+        </div>
+
+        <div class="gallery-controls">
+          <span id="storySlideCounter">01 / 03</span>
+          <button type="button" class="arrow-btn arrow-btn--prev" id="storyPrev" aria-label="Предыдущее фото">←</button>
+          <button type="button" class="arrow-btn" id="storyNext" aria-label="Следующее фото">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-band reveal">
+      <div class="container">
+        <div class="eyebrow">ПОДБОРКА</div>
+        <h2 class="font-serif related-band__title">Рядом по духу</h2>
+
+        <div class="related-grid">
+          <article class="place-card">
+            <div class="place-card__thumb">
+              <img
+                src="img/discovery-1.webp"
+                alt="discovery coffee"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">СЕВЕР · 09:00–22:00</div>
+              <h3 class="font-serif place-card__name">discovery coffee</h3>
+              <p class="place-card__text">Место для разговоров и новых идей.</p>
+              <a href="story.html" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-card__thumb">
+              <img
+                src="img/krendel-1.webp"
+                alt="Krendel"
+              >
+            </div>
+            <div class="place-card__body">
+              <div class="place-card__meta">ЮГ · 08:30–20:00</div>
+              <h3 class="font-serif place-card__name">Krendel</h3>
+              <p class="place-card__text">Фильтр-кофе и люди по соседству.</p>
+              <a href="story.html" class="place-card__link">СМОТРЕТЬ МЕСТО ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Lil2DrillcoffeX</div>
+          <div class="footer__sub">Кулябин Артём Cs-306(c)</div>
+        </div>
+        <div class="footer__nav">
+          <a href="index.html">Главная</a>
+          <a href="places.html">Кофейни</a>
+          <a href="story.html">История кофейни</a>
+          <a href="about.html">О проекте</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        ©Lil2DrillciffeX 2026 • Экзамен по Веб Дизайну
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+

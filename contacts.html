@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Lil2DrillcoffeX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">Lil2DrillcoffeX</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="places.html" class="nav__link">Кофейни</a>
+        <a href="story.html" class="nav__link">История</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+        <a href="contacts.html" class="nav__link is-active">Контакты</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contacts-head hero-anim">
+      <div class="container">
+        <div class="eyebrow">КОНТАКТЫ / ОБРАТНАЯ СВЯЗЬ</div>
+        <h1 class="font-serif contacts-title">Давайте знакомиться</h1>
+        <p class="contacts-sub">Предложите кофейню, расскажите историю или просто скажите привет.</p>
+      </div>
+    </section>
+
+    <section class="contacts-main-band reveal">
+      <div class="container contacts-grid">
+        <div>
+          <div class="eyebrow">НАПИСАТЬ НАМ</div>
+          <h2 class="font-serif contact-info__title">Хороший разговор<br>начинается здесь.</h2>
+          <p class="contact-info__text">
+            Мы читаем каждое письмо и обычно отвечаем в течение пары рабочих дней.
+          </p>
+          <div class="contact-mail">Lil2DriL@gmail.com</div>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="contact-tg">TELEGRAM ↗</a>
+        </div>
+
+        <div class="message-card">
+          <h2 class="font-serif message-card__title">Ваше сообщение</h2>
+
+          <form id="feedbackForm" novalidate>
+            <div class="field-group">
+              <label for="fbName" class="field-label">ИМЯ</label>
+              <input type="text" id="fbName" class="field-input" placeholder="Как к вам обращаться?">
+              <span class="field-error" id="errFbName"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="fbEmail" class="field-label">EMAIL</label>
+              <input type="email" id="fbEmail" class="field-input" placeholder="you@example.com">
+              <span class="field-error" id="errFbEmail"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="fbMsg" class="field-label">СООБЩЕНИЕ</label>
+              <textarea id="fbMsg" class="field-textarea" placeholder="Расскажите нам..."></textarea>
+              <span class="field-error" id="errFbMsg"></span>
+            </div>
+
+            <button type="submit" class="btn btn--accent">ОТПРАВИТЬ СООБЩЕНИЕ ↗</button>
+            <div class="form-consent">Нажимая кнопку, вы соглашаетесь с обработкой данных.</div>
+            <div class="form-success-card" id="fbSuccessCard">
+              <div class="form-success-card__title">✓ Спасибо за письмо!</div>
+              <div class="form-success-card__desc">Мы ответим в течение пары рабочих дней.</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-band reveal">
+      <div class="container">
+        <div class="eyebrow">ЕСТЬ ВОПРОСЫ?</div>
+        <h2 class="font-serif faq-band__title">Мы на связи</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span>Как предложить кофейню для гида?</span>
+              <span class="faq-sign">+</span>
+            </button>
+            <div class="faq-panel">
+              Напишите название, район и коротко опишите атмосферу в форме выше или на почту Lil2DriL@gmail.com.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">
+              <span>Как мы выбираем места?</span>
+              <span class="faq-sign">+</span>
+            </button>
+            <div class="faq-panel">
+              Обращаем внимание на качество кофе, свет, посадку и живую историю места в городе.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Lil2DrillcoffeX</div>
+          <div class="footer__sub">Кулябин Артём Cs-306(c)</div>
+        </div>
+        <div class="footer__nav">
+          <a href="index.html">Главная</a>
+          <a href="places.html">Кофейни</a>
+          <a href="story.html">История кофейни</a>
+          <a href="about.html">О проекте</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        ©Lil2DrillciffeX 2026 • Экзамен по Веб Дизайну
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
